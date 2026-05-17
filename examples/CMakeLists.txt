@@ -1,0 +1,1 @@
+add_subdirectory(example_sdl3_empty)
