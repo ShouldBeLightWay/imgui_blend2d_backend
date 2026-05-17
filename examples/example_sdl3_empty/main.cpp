@@ -45,7 +45,6 @@ int main(int, char**)
         ImGui::NewFrame();
         ImGui::Render();
 
-        SDL_Delay(16);
     }
 
     ImGui_ImplBlend2D_Shutdown();
