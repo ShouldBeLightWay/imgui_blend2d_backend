@@ -7,3 +7,6 @@
 [submodule "external/SDL"]
 	path = external/SDL
 	url = https://github.com/libsdl-org/SDL.git
+[submodule "external/asmjit"]
+	path = external/asmjit
+	url = git@github.com:asmjit/asmjit.git
